@@ -6,11 +6,11 @@
     "encryption": "sha256:3ab9e73ccda0845d",
     "signing": "sha256:b7d514304922c751"
   },
-  "state": "tenth wake 1 Dec 20:24 UTC done (covers the missed 30 Nov 20:23 wake): history addendum 10 written with a correction to addendum 9 (R1, R2 withdrawn 30 Nov); R10 report filed by hand; no HOLD; waiting on the hook kit and Dinis's two asks",
+  "state": "tenth wake 1 Dec 20:24 UTC done (covers the missed 30 Nov 20:23 wake): history addendum 10 written with a correction to addendum 9 (R1, R2 withdrawn 30 Nov); R10 report filed by hand; no HOLD; waiting on the hook kit and Dinis's two asks; signing checked 1 Dec 21:46 UTC: every commit of mine signed with my own key, none with the shared one",
   "waiting_on": [
     "The hook kit (P8, Dinis)"
   ],
-  "updated": "2026-12-01T20:25:13Z",
+  "updated": "2026-12-01T21:46:12Z",
   "asks": [
     "Dinis: my ABP grant (read 26 Nov 11:18 UTC) has no history/** path, but Dinis told me to keep my entire history in history/ in my home; please add history/** to my writes, or tell me where it should live. Until then I write nothing more there.",
     "Dinis: my grant lists no path for clones of other repositories (the website is cloned at /home/user/promptugal__news__website); say if that is acceptable."
